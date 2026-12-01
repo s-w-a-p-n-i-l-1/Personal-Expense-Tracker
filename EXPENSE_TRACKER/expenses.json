@@ -1,0 +1,22 @@
+[
+    {
+        "amount": 22.0,
+        "category": "loda",
+        "description": "lasan"
+    },
+    {
+        "amount": 99.0,
+        "category": "pudi",
+        "description": "bhasam"
+    },
+    {
+        "amount": 31.0,
+        "category": "ghe ",
+        "description": "na"
+    },
+    {
+        "amount": 200.0,
+        "category": "eat",
+        "description": "khana to padega na "
+    }
+]
