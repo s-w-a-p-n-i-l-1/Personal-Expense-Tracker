@@ -143,13 +143,15 @@ def upd_expense():
     try:
         new_id=int(input(" enter the expense ID. -> "))
         if new_id<=0:
-            new_amount=float(input("enter the new amount -> "))
-            print(" Value must be positive ")
-            return
-        if new_id<=0:
             print(" id must be positive ")
             return
+        new_amount=float(input("enter the new amount -> "))
+        if new_id<=0:
+            print(" Value must be positive ")
+            return
         new_category=input("enter thhe new category -> ").strip()
+        if not new_category:
+            print(" Category cannot be empty ")
         new_desc=input("enter the new description.").strip()
     except ValueError:
         print(" Enter Valid Input ")
