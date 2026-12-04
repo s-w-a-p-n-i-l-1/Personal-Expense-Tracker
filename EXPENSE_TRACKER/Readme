@@ -1,26 +1,53 @@
 # Personal Expense Tracker
-A beginner-friendly expense tracking application built using Python and MySQL.
+
+This is my Python project for managing daily expenses using MySQL.
+
+I built this project to practise Python functions, database connectivity and SQL queries.
 
 ## Features
-- Add expenses
+
+- Add an expense
 - View all expenses
-- Delete expenses
-- Update existing expenses
+- Update an expense
+- Delete an expense
 - Search expenses by category
 - Calculate total expenses
-- Validate user inputs
-- Handle database errors
 
-## Technologies Used
+## Technologies
+
 - Python
 - MySQL
-- MySQL Connector
-
-## Requirements
-- Python 3
-- MySQL Server
 - mysql-connector-python
 
-## Learning Project
+## How to Run
 
-This project was created to practise Python functions, exception handling, SQL queries, database connectivity, CRUD operations and to add in my resume 😊.
+1. Clone this repository.
+2. Install the required package:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Create a MySQL database named `expense_tracker`.
+4. Create the `expense` table using the SQL structure in the project.
+5. Add your MySQL username and password in `connect_db()` in `main.py`.
+6. Run:
+
+```bash
+python main.py
+```
+
+## What I Learned
+
+While building this project, I learned how to:
+
+- Connect Python with MySQL.
+- Insert, view, update and delete records.
+- Use SQL queries from Python.
+- Handle invalid inputs and database errors.
+
+## Author
+
+Swapnil Meshram
+
+GitHub: [s-w-a-p-n-i-l-1](https://github.com/s-w-a-p-n-i-l-1)
